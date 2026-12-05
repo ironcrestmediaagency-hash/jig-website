@@ -1,5 +1,9 @@
 {
   "crons": [
-    { "path": "/api/daily", "schedule": "0 14 * * *" }
-  ]
+    {
+      "path": "/api/daily",
+      "schedule": "0 14 * * *"
+    }
+  ],
+  "cleanUrls": true
 }

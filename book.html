@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Book a Call | Jackson Investments Group</title>
+<meta name="description" content="Book a free 20-minute call to see if your workers’ comp bill is worth checking.">
+<link rel="icon" type="image/webp" href="logo.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#070707;--bg2:#0E0E0D;--panel:#141412;--line:#2A2722;--ink:#F1EBDF;--mut:#A59E90;--gold:#BE9A59;--gold2:#D7B877;--tint:rgba(190,154,89,.12)}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Inter Tight",Inter,"Helvetica Neue",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Libre Caslon Text","Big Caslon",Georgia,serif;font-weight:400;line-height:1.15;margin:0}
+p{margin:0}a{color:inherit}
+button{font:inherit;color:inherit}
+.ico{width:18px;height:18px;flex:none;stroke:currentColor;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+:focus-visible{outline:2px solid var(--gold2);outline-offset:3px}
+
+.nav{border-bottom:1px solid var(--line)}
+.nav .in{max-width:1180px;margin:0 auto;padding:16px max(4vw,16px);display:flex;justify-content:space-between;align-items:center;gap:16px}
+.brand{display:flex;align-items:center;gap:14px;text-decoration:none}
+.brand img{width:34px;height:auto}
+.w1{display:block;font-family:"Libre Caslon Text",Georgia,serif;font-size:21px;letter-spacing:.32em;line-height:1}
+.w2{display:block;font-size:10px;letter-spacing:.34em;color:var(--mut);margin-top:5px}
+.back{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--mut);text-decoration:none}
+.back:hover{color:var(--ink)}
+.back{white-space:nowrap}
+
+main{max-width:1180px;margin:0 auto;padding:clamp(28px,5vw,64px) max(4vw,16px) 80px}
+.card{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr) minmax(0,250px);background:var(--panel);border:1px solid var(--line);min-height:560px}
+.card.form-step{grid-template-columns:minmax(0,300px) minmax(0,1fr)}
+
+/* left: event info */
+.info{padding:32px 28px;border-right:1px solid var(--line);display:flex;flex-direction:column;gap:20px}
+.org{display:flex;align-items:center;gap:12px;color:var(--mut);font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase}
+.org img{width:40px;height:auto}
+.info h1{font-size:30px}
+.meta{display:grid;gap:12px;padding:0;margin:0;list-style:none}
+.meta li{display:flex;gap:12px;align-items:flex-start;color:#D8D0C1;font-weight:500}
+.meta li .ico{color:var(--gold);margin-top:2px}
+.meta li.picked{color:var(--gold2)}
+.info .desc{color:var(--mut);font-size:15px}
+.expect{list-style:none;margin:0;padding:18px 0 0;border-top:1px solid var(--line);display:grid;gap:10px}
+.expect li{display:flex;gap:10px;color:#CFC7B8;font-size:15px}
+.expect .ico{color:var(--gold);width:16px;height:16px;margin-top:3px}
+.help{margin-top:auto;font-size:14px;color:var(--mut)}
+.help a{color:var(--gold2);white-space:nowrap}
+
+/* middle: month */
+.cal{padding:32px clamp(20px,3vw,36px);border-right:1px solid var(--line)}
+.step-t{font-size:22px;margin-bottom:22px}
+.mhead{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px}
+.mname{font-family:"Libre Caslon Text",Georgia,serif;font-size:19px}
+.arrows{display:flex;gap:6px}
+.arw{width:38px;height:38px;display:grid;place-items:center;background:transparent;border:1px solid var(--line);cursor:pointer;color:var(--ink)}
+.arw:hover:not(:disabled){border-color:var(--gold);color:var(--gold2)}
+.arw:disabled{opacity:.3;cursor:default}
+.grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}
+.dow{font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--mut);text-align:center;padding:6px 0 8px}
+.d{aspect-ratio:1/1;max-height:62px;display:grid;place-items:center;position:relative;border:1px solid transparent;background:transparent;font-size:16px;color:#4A463F;cursor:default}
+.d.on{color:var(--gold2);background:var(--tint);border-color:rgba(190,154,89,.28);cursor:pointer;font-weight:600}
+.d.on:hover{border-color:var(--gold)}
+.d.sel{background:var(--gold);color:#0B0A08;border-color:var(--gold)}
+.d.today::after{content:"";position:absolute;bottom:7px;left:50%;width:4px;height:4px;margin-left:-2px;background:currentColor;border-radius:50%}
+.d.full{color:#6B655B;text-decoration:line-through;text-decoration-color:#4A463F}
+.legend{display:flex;flex-wrap:wrap;gap:18px;margin-top:18px;font-size:13px;color:var(--mut)}
+.legend span{display:inline-flex;align-items:center;gap:8px}
+.legend i{width:12px;height:12px;display:inline-block}
+.tz{display:flex;align-items:center;gap:10px;margin-top:22px;padding-top:18px;border-top:1px solid var(--line);font-size:14px;color:#CFC7B8}
+.tz .ico{color:var(--gold)}
+.tz small{color:var(--mut);font-size:13px}
+
+/* right: times */
+.times{padding:32px 22px;display:flex;flex-direction:column}
+.times h3{font-family:"Inter Tight",sans-serif;font-size:15px;font-weight:600;margin-bottom:16px;color:#D8D0C1}
+.tlist{display:grid;gap:8px;overflow-y:auto;max-height:470px;padding-right:4px}
+.trow{display:grid;grid-template-columns:minmax(0,1fr);gap:8px}
+.trow.picked{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.t{min-height:50px;border:1px solid rgba(190,154,89,.45);background:transparent;color:var(--gold2);font-weight:600;font-size:15px;cursor:pointer}
+.t:hover{border-color:var(--gold);background:var(--tint)}
+.t:disabled{border-color:#1F1D19;color:#4A463F;text-decoration:line-through;cursor:not-allowed;background:#0B0B0A}
+.trow.picked .t{background:#2A2722;border-color:#2A2722;color:var(--ink)}
+.next{min-height:50px;border:0;background:var(--gold);color:#0B0A08;font-weight:600;font-size:13px;letter-spacing:.14em;text-transform:uppercase;cursor:pointer}
+.next:hover{background:var(--gold2)}
+.empty{color:var(--mut);font-size:15px;display:flex;flex-direction:column;align-items:flex-start;gap:12px}
+.empty .ico{width:28px;height:28px;color:var(--gold)}
+
+/* details */
+.details{padding:32px clamp(20px,4vw,48px)}
+.backbtn{width:40px;height:40px;display:grid;place-items:center;border:1px solid var(--line);background:transparent;cursor:pointer;color:var(--gold2);margin-bottom:20px}
+.backbtn:hover{border-color:var(--gold)}
+form{display:grid;gap:16px;max-width:620px}
+.row2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+label{display:grid;gap:6px;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--mut)}
+input,select,textarea{font:16px "Inter Tight",sans-serif;color:var(--ink);background:#0A0A09;border:1px solid var(--line);padding:12px 14px;min-height:48px;width:100%;border-radius:0}
+input:focus,select:focus,textarea:focus{border-color:var(--gold);outline:none}
+textarea{min-height:100px;resize:vertical}
+.go{min-height:54px;border:0;background:var(--gold);color:#0B0A08;font-weight:600;font-size:14px;letter-spacing:.16em;text-transform:uppercase;cursor:pointer;justify-self:start;padding:0 34px}
+.go:hover{background:var(--gold2)}.go:disabled{opacity:.6;cursor:wait}
+.fmsg{font-size:15px;color:var(--gold);min-height:1.5em}
+.trap{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+
+/* done */
+.done{grid-column:1/-1;padding:clamp(40px,7vw,90px) max(4vw,20px);display:grid;justify-items:center;text-align:center;gap:16px}
+.badge{width:64px;height:64px;border:1px solid var(--gold);display:grid;place-items:center;color:var(--gold2)}
+.badge .ico{width:30px;height:30px;stroke-width:2}
+.done h2{font-size:clamp(30px,4vw,42px)}
+.done .when{display:inline-flex;align-items:center;gap:10px;font-size:18px;color:var(--gold2)}
+.done p{color:#CFC7B8;max-width:52ch}
+.done .links{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:8px}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:50px;padding:0 24px;border:1px solid var(--gold);text-decoration:none;font-size:13px;font-weight:600;letter-spacing:.16em;text-transform:uppercase}
+.btn.solid{background:var(--gold);color:#0B0A08}
+.state{grid-column:2/-1;padding:40px;color:var(--mut)}
+.state a{color:var(--gold2)}
+
+@media(max-width:980px){
+  .card,.card.form-step{grid-template-columns:minmax(0,1fr)}
+  .info,.cal{border-right:0;border-bottom:1px solid var(--line)}
+  .info{padding:26px 22px}
+  .tlist{max-height:none;grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}
+  .state{grid-column:1}
+  .trow.picked{grid-column:1/-1}
+}
+@media(max-width:520px){.row2{grid-template-columns:minmax(0,1fr)}.d{font-size:15px}.grid{gap:4px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></symbol>
+  <symbol id="i-left" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol>
+  <symbol id="i-right" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></symbol>
+  <symbol id="i-back" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></symbol>
+  <symbol id="i-dollar" viewBox="0 0 24 24"><path d="M12 3v18M16.5 7.5c-.8-1.3-2.4-2-4.5-2-2.6 0-4 1.3-4 3s1.4 2.6 4 3.2 4.5 1.4 4.5 3.3-1.8 3.3-4.5 3.3c-2.2 0-3.9-.8-4.8-2.3"/></symbol>
+  <symbol id="i-file" viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6zM14 3v4h4M9 12h6M9 16h6"/></symbol>
+</svg>
+<nav class="nav"><div class="in">
+  <a class="brand" href="/"><img src="logo.webp" alt="" onerror="this.remove()"><span><span class="w1">JACKSON</span><span class="w2">INVESTMENTS GROUP</span></span></a>
+  <a class="back" href="/"><svg class="ico"><use href="#i-back"/></svg>Back to site</a>
+</div></nav>
+
+<main>
+  <div class="card" id="card">
+    <aside class="info">
+      <div class="org"><img src="logo.webp" alt="" onerror="this.remove()">Jackson Investments Group</div>
+      <h1>Workers’ comp bill review</h1>
+      <ul class="meta">
+        <li><svg class="ico"><use href="#i-clock"/></svg><span id="mDur">20 min</span></li>
+        <li><svg class="ico"><use href="#i-phone"/></svg><span>Phone call. We call you.</span></li>
+        <li><svg class="ico"><use href="#i-dollar"/></svg><span>Free, no obligation</span></li>
+        <li class="picked" id="mPick" hidden><svg class="ico"><use href="#i-cal"/></svg><span id="mPickT"></span></li>
+        <li id="mTz" hidden><svg class="ico"><use href="#i-globe"/></svg><span>Arizona time (MST)</span></li>
+      </ul>
+      <p class="desc">A quick call to see if your workers’ comp bill is worth checking. No prep needed.</p>
+      <ul class="expect">
+        <li><svg class="ico"><use href="#i-check"/></svg>We ask about your crew, office staff and subcontractors</li>
+        <li><svg class="ico"><use href="#i-check"/></svg>We tell you what documents to send for a free estimate</li>
+        <li><svg class="ico"><use href="#i-check"/></svg>You get a calendar invite right after you book</li>
+      </ul>
+      <p class="help">Rather talk now? Call or text <a href="tel:+16026407052">(602) 640-7052</a></p>
+    </aside>
+
+    <section class="cal" id="sCal" aria-label="Choose a date">
+      <h2 class="step-t">Select a date &amp; time</h2>
+      <div class="mhead">
+        <p class="mname" id="mName" aria-live="polite"></p>
+        <div class="arrows">
+          <button class="arw" id="prev" type="button" aria-label="Previous month"><svg class="ico"><use href="#i-left"/></svg></button>
+          <button class="arw" id="next" type="button" aria-label="Next month"><svg class="ico"><use href="#i-right"/></svg></button>
+        </div>
+      </div>
+      <div class="grid" id="grid"></div>
+      <div class="legend">
+        <span><i style="background:var(--tint);border:1px solid rgba(190,154,89,.4)"></i>Open</span>
+        <span><i style="background:var(--gold)"></i>Selected</span>
+        <span><i style="border:1px solid #2A2722"></i>Unavailable</span>
+      </div>
+      <div class="tz"><svg class="ico"><use href="#i-globe"/></svg><span>Arizona time (MST)<br><small id="tzLocal"></small></span></div>
+    </section>
+
+    <section class="times" id="sTimes" aria-label="Choose a time">
+      <h3 id="tDay"></h3>
+      <div class="tlist" id="tlist"></div>
+    </section>
+
+    <section class="details" id="sForm" hidden aria-label="Your details">
+      <button class="backbtn" id="backBtn" type="button" aria-label="Back to times"><svg class="ico"><use href="#i-back"/></svg></button>
+      <h2 class="step-t">Enter your details</h2>
+      <form id="bForm" novalidate>
+        <div class="row2"><label>Name<input id="bName" autocomplete="name"></label><label>Company<input id="bCo" autocomplete="organization"></label></div>
+        <div class="row2"><label>Phone<input id="bPhone" type="tel" autocomplete="tel"></label><label>Email<input id="bEmail" type="email" autocomplete="email"></label></div>
+        <div class="row2"><label>Trade<select id="bTrade"><option>Roofing</option><option>Framing</option><option>Demolition</option><option>Staffing</option><option>Trucking</option><option>Manufacturing</option><option>Other</option></select></label><label>Employees<select id="bSize"><option>Under 15</option><option selected>15–50</option><option>50–150</option><option>150+</option></select></label></div>
+        <label>Anything we should know<textarea id="bNotes"></textarea></label>
+        <label class="trap" aria-hidden="true">Website<input id="bWeb" tabindex="-1" autocomplete="off"></label>
+        <button class="go" type="submit" id="bGo">Schedule call</button>
+        <p class="fmsg" id="bMsg" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <p class="state" id="state" hidden></p>
+  </div>
+</main>
+
+<script>
+{
+  const $=id=>document.getElementById(id);
+  const esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const MON=['January','February','March','April','May','June','July','August','September','October','November','December'];
+  const DOW=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+  const FULLDOW=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+  const card=$('card');
+  let slots=[],byDate=new Map(),today='',lastDay='',month=null,minMonth=null,maxMonth=null,selDate=null,pick=null;
+  const key=(y,m,d)=>`${y}-${String(m+1).padStart(2,'0')}-${String(d).padStart(2,'0')}`;
+  const parts=k=>{const [y,m,d]=k.split('-').map(Number);return {y,m:m-1,d}};
+  const longDate=k=>{const p=parts(k),w=new Date(Date.UTC(p.y,p.m,p.d)).getUTCDay();return `${FULLDOW[w]}, ${MON[p.m]} ${p.d}`};
+  const localTZ=Intl.DateTimeFormat().resolvedOptions().timeZone;
+  const localTime=iso=>new Date(iso).toLocaleTimeString([], {hour:'numeric',minute:'2-digit'});
+  if(localTZ&&localTZ!=='America/Phoenix')$('tzLocal').textContent='Your time is shown next to each slot';
+
+  function drawMonth(){
+    const {y,m}=month;
+    $('mName').textContent=`${MON[m]} ${y}`;
+    const first=new Date(Date.UTC(y,m,1)).getUTCDay(),n=new Date(Date.UTC(y,m+1,0)).getUTCDate();
+    let h=DOW.map(d=>`<div class="dow">${d}</div>`).join('');
+    for(let i=0;i<first;i++)h+='<span></span>';
+    for(let d=1;d<=n;d++){
+      const k=key(y,m,d),list=byDate.get(k),inWin=k>=today&&k<=lastDay,open=list&&list.some(s=>s.open!==false);
+      const cls=['d'];if(open)cls.push('on');else if(inWin)cls.push('full');if(k===selDate)cls.push('sel');if(k===today)cls.push('today');
+      h+=open?`<button type="button" class="${cls.join(' ')}" data-d="${k}" aria-pressed="${k===selDate}" aria-label="${esc(longDate(k))}, times available">${d}</button>`
+             :`<span class="${cls.join(' ')}" aria-hidden="true">${d}</span>`;
+    }
+    $('grid').innerHTML=h;
+    const mi=month.y*12+month.m;
+    $('prev').disabled=mi<=minMonth;$('next').disabled=mi>=maxMonth;
+  }
+  function drawTimes(){
+    if(!selDate){$('tDay').textContent='';$('tlist').innerHTML=`<div class="empty"><svg class="ico"><use href="#i-cal"/></svg>Pick a highlighted day to see open times.</div>`;return;}
+    $('tDay').textContent=longDate(selDate);
+    const showLocal=localTZ&&localTZ!=='America/Phoenix';
+    $('tlist').innerHTML=(byDate.get(selDate)||[]).map(s=>{
+      if(s.open===false)return `<div class="trow"><button class="t" type="button" disabled aria-label="${esc(s.label)} unavailable">${esc(s.label)}</button></div>`;
+      const p=pick&&pick.start===s.start;
+      return `<div class="trow${p?' picked':''}"><button class="t" type="button" data-s="${esc(s.start)}" aria-pressed="${p}">${esc(s.label)}${showLocal?`<br><small style="font-weight:400;color:var(--mut)">${esc(localTime(s.start))} yours</small>`:''}</button>${p?'<button class="next" type="button" id="toForm">Next</button>':''}</div>`;
+    }).join('');
+  }
+  function setPickMeta(){
+    $('mPick').hidden=!pick;$('mTz').hidden=!pick;
+    if(pick)$('mPickT').textContent=`${pick.label}, ${longDate(pick.date)}`;
+  }
+  function step(form){
+    $('sCal').hidden=form;$('sTimes').hidden=form;$('sForm').hidden=!form;card.classList.toggle('form-step',form);
+    if(form)$('bName').focus();
+  }
+  function fallback(msg){
+    $('sCal').hidden=true;$('sTimes').hidden=true;card.classList.add('form-step');
+    const s=$('state');s.hidden=false;s.innerHTML=msg||'Online booking is being set up. Call or text <a href="tel:+16026407052">(602) 640-7052</a> and we’ll set a time.';
+  }
+  async function load(){
+    try{
+      const r=await fetch('/api/slots',{cache:'no-store'});
+      if(!r.ok)return fallback();
+      const j=await r.json();slots=j.slots||[];
+      byDate=new Map();slots.forEach(s=>{if(!byDate.has(s.date))byDate.set(s.date,[]);byDate.get(s.date).push(s)});
+      today=j.today||(slots[0]&&slots[0].date)||'';lastDay=j.lastDay||(slots.length?slots[slots.length-1].date:today);
+      if(j.callMin)$('mDur').textContent=j.callMin+' min';
+      const firstOpen=slots.find(s=>s.open!==false);
+      if(!firstOpen)return fallback('No open times this week. Call or text <a href="tel:+16026407052">(602) 640-7052</a> and we’ll fit you in.');
+      const a=parts(today),b=parts(lastDay);minMonth=a.y*12+a.m;maxMonth=b.y*12+b.m;
+      if(selDate&&!(byDate.get(selDate)||[]).some(s=>s.open!==false))selDate=null;
+      const f=parts(selDate||firstOpen.date);month={y:f.y,m:f.m};
+      if(!selDate&&window.innerWidth>980)selDate=firstOpen.date;
+      drawMonth();drawTimes();
+    }catch(e){fallback()}
+  }
+  $('prev').onclick=()=>{const i=month.y*12+month.m-1;month={y:Math.floor(i/12),m:i%12};drawMonth()};
+  $('next').onclick=()=>{const i=month.y*12+month.m+1;month={y:Math.floor(i/12),m:i%12};drawMonth()};
+  $('grid').addEventListener('click',e=>{const b=e.target.closest('.d.on');if(!b)return;selDate=b.dataset.d;pick=null;setPickMeta();drawMonth();drawTimes();
+    if(window.innerWidth<=980)$('sTimes').scrollIntoView({behavior:'smooth',block:'start'});});
+  $('tlist').addEventListener('click',e=>{
+    if(e.target.closest('#toForm')){step(true);return;}
+    const b=e.target.closest('.t');if(!b||b.disabled)return;
+    pick=slots.find(s=>s.start===b.dataset.s);setPickMeta();drawTimes();
+  });
+  $('backBtn').onclick=()=>{step(false);drawTimes();};
+  $('bForm').addEventListener('submit',async e=>{
+    e.preventDefault();const v=id=>$(id).value.trim();
+    if(!pick)return step(false);
+    if(!v('bName')||!v('bCo')||v('bPhone').replace(/\D/g,'').length<10||!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v('bEmail'))){$('bMsg').textContent='Please add your name, company, a 10-digit phone and a valid email.';return;}
+    $('bGo').disabled=true;$('bGo').textContent='Scheduling…';$('bMsg').textContent='';
+    try{
+      const r=await fetch('/api/book',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({start:pick.start,name:v('bName'),company:v('bCo'),phone:v('bPhone'),email:v('bEmail'),trade:v('bTrade'),size:v('bSize'),notes:v('bNotes'),website:v('bWeb')})});
+      const j=await r.json().catch(()=>({}));
+      if(r.ok&&j.ok){
+        card.className='card';card.innerHTML=`<section class="done" aria-live="polite"><div class="badge"><svg class="ico"><use href="#i-check"/></svg></div><h2>You’re scheduled</h2><p class="when"><svg class="ico"><use href="#i-cal"/></svg>${esc(pick.label)}, ${esc(longDate(pick.date))} · Arizona time</p><p>A calendar invite is on its way to ${esc(v('bEmail'))}. We’ll call you at ${esc(v('bPhone'))}.</p><div class="links"><a class="btn solid" href="/onboarding.html"><svg class="ico"><use href="#i-file"/></svg>Get a head start</a><a class="btn" href="/">Back to site</a></div></section>`;
+        window.scrollTo({top:0,behavior:'smooth'});return;
+      }
+      if(r.status===409){$('bMsg').textContent='';pick=null;setPickMeta();step(false);await load();$('tDay').insertAdjacentHTML('afterend','<p class="fmsg" style="margin:-8px 0 10px">That time was just taken. Pick another.</p>');}
+      else if(r.status===400){$('bMsg').textContent='Please check your phone number and email.';}
+      else{$('bMsg').textContent='That didn’t go through. Call or text (602) 640-7052 and we’ll set it up.';}
+    }catch(err){$('bMsg').textContent='That didn’t go through. Call or text (602) 640-7052.';}
+    $('bGo').disabled=false;$('bGo').textContent='Schedule call';
+  });
+  drawTimes();load();
+}
+</script>
+</body>
+</html>

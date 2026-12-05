@@ -71,8 +71,8 @@ a{color:inherit}
       <img src="logo.webp" alt="" onerror="this.remove()">
       <span><span class="w1" style="display:block">JACKSON</span><span class="w2" style="display:block">INVESTMENTS GROUP</span></span>
     </a>
-    <div class="links"><a href="#how">How it works</a><a href="#find">What we find</a><a href="#pricing">Pricing</a><a href="#faq">Questions</a><a href="#book">Book a call</a></div>
-    <a class="btn" href="#book">Book a call</a>
+    <div class="links"><a href="#how">How it works</a><a href="#find">What we find</a><a href="#pricing">Pricing</a><a href="#faq">Questions</a><a href="/book">Book a call</a></div>
+    <a class="btn" href="/book">Book a call</a>
   </div>
 </nav>
 
@@ -95,7 +95,7 @@ a{color:inherit}
       <p class="eyebrow">Free overcharge check</p>
       <h1>Your workers’ comp bill is likely wrong. <em>We get the money back.</em></h1>
       <p class="lead">We review your year-end audit for free. If your insurer overcharged you, we build the dispute and you keep 80% of every dollar recovered. Find nothing, owe nothing.</p>
-      <div class="cta"><a class="btn solid" href="tel:+16026407052">Call (602) 640-7052</a><a class="btn" href="#book">Book a call</a></div>
+      <div class="cta"><a class="btn solid" href="tel:+16026407052">Call (602) 640-7052</a><a class="btn" href="/book">Book a call</a></div>
       <p class="mail">Or write to <a href="mailto:jacksoninvestmentsjig@gmail.com">jacksoninvestmentsjig@gmail.com</a></p>
     </div>
     <div class="sheetbox">
@@ -340,71 +340,6 @@ textarea{min-height:110px;resize:vertical}
 @media(max-width:860px){.contact .wrap{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:480px){.row2{grid-template-columns:minmax(0,1fr)}}
 </style>
-<style>
-.book{border-top:1px solid var(--line)}
-.book .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,64px);align-items:start}
-.book h2{font-size:clamp(34px,4.4vw,52px)}
-.expect{list-style:none;margin:26px 0 0;padding:0;border-top:1px solid var(--line)}
-.expect li{padding:14px 0 14px 34px;border-bottom:1px solid var(--line);position:relative;color:#CFC7B8}
-.expect li::before{content:"";position:absolute;left:4px;top:22px;width:14px;height:7px;border-left:2px solid var(--gold);border-bottom:2px solid var(--gold);transform:rotate(-45deg)}
-.bk{background:var(--panel);border:1px solid var(--line);padding:clamp(20px,3vw,32px);min-height:420px}
-.bk .step{font-size:12px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin:0 0 12px}
-.days{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;scroll-snap-type:x mandatory}
-.day{flex:none;scroll-snap-align:start;min-width:84px;min-height:72px;border:1px solid var(--line);background:#0A0A09;color:var(--ink);cursor:pointer;display:grid;place-items:center;padding:8px 10px;font:500 14px/1.3 "Inter Tight",sans-serif}
-.day b{display:block;font-family:"Libre Caslon Text",Georgia,serif;font-weight:400;font-size:20px}
-.day span{color:var(--mut);font-size:12px;letter-spacing:.14em;text-transform:uppercase}
-.day[aria-pressed="true"]{border-color:var(--gold);background:rgba(190,154,89,.12)}
-.times{display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:8px;margin-top:22px}
-.tm{min-height:48px;border:1px solid var(--line);background:#0A0A09;color:var(--ink);cursor:pointer;font:500 15px "Inter Tight",sans-serif;white-space:nowrap}
-.tm:hover,.day:hover{border-color:var(--gold)}
-.tm[aria-pressed="true"]{background:var(--gold);color:#0B0A08;border-color:var(--gold)}
-[hidden]{display:none!important}
-.tm:disabled{cursor:not-allowed;color:#4A463F;background:#080807;border-color:#1C1A17;text-decoration:line-through;text-decoration-color:#3A362F}
-.tm:disabled:hover{border-color:#1C1A17}
-.tz{font-size:13px;color:var(--mut);margin-top:12px}
-.bform{display:grid;gap:14px;margin-top:26px;padding-top:22px;border-top:1px solid var(--line)}
-.bform .sel{font-family:"Libre Caslon Text",Georgia,serif;font-size:22px}
-.bform .sel em{font-style:normal;color:var(--gold)}
-.bstate{color:var(--mut);padding:28px 0}
-.bdone{text-align:left;padding:10px 0}
-.bdone h3{font-size:30px;margin:6px 0 12px}
-.bdone p{color:#CFC7B8;margin-top:8px}
-.trap{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
-@media(max-width:860px){.book .wrap{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section class="band book" id="book">
-  <div class="wrap">
-    <div>
-      <p class="eyebrow">Book a call</p>
-      <h2>Pick a time. We’ll call you.</h2>
-      <p class="lead">A 20-minute call to see if your bill is worth checking. No prep needed, no cost.</p>
-      <ul class="expect">
-        <li>We ask about your crew, office staff and subcontractors</li>
-        <li>We tell you what documents to send for a free estimate</li>
-        <li>You get a calendar invite right after you book</li>
-      </ul>
-    </div>
-    <div class="bk" id="bk" aria-live="polite">
-      <p class="step">1. Choose a day</p>
-      <div class="days" id="bDays" role="group" aria-label="Available days"></div>
-      <p class="step" style="margin-top:24px">2. Choose a time</p>
-      <div class="times" id="bTimes" role="group" aria-label="Available times"></div>
-      <p class="tz" id="bTz">Times are Arizona time (MST).</p>
-      <p class="bstate" id="bState">Loading available times…</p>
-      <form class="bform" id="bForm" hidden novalidate>
-        <p class="sel" id="bSel"></p>
-        <div class="row2"><label>Name<input id="bName" autocomplete="name"></label><label>Company<input id="bCo" autocomplete="organization"></label></div>
-        <div class="row2"><label>Phone<input id="bPhone" type="tel" autocomplete="tel"></label><label>Email<input id="bEmail" type="email" autocomplete="email"></label></div>
-        <div class="row2"><label>Trade<select id="bTrade"><option>Roofing</option><option>Framing</option><option>Demolition</option><option>Staffing</option><option>Trucking</option><option>Manufacturing</option><option>Other</option></select></label><label>Employees<select id="bSize"><option>Under 15</option><option selected>15–50</option><option>50–150</option><option>150+</option></select></label></div>
-        <label>Anything we should know<textarea id="bNotes"></textarea></label>
-        <label class="trap" aria-hidden="true">Website<input id="bWeb" tabindex="-1" autocomplete="off"></label>
-        <button class="btn solid" type="submit" id="bGo">Confirm my call</button>
-        <p class="fmsg" id="bMsg"></p>
-      </form>
-    </div>
-  </div>
-</section>
-
 <section class="band contact" id="check">
   <div class="wrap">
     <div>
@@ -462,54 +397,6 @@ footer{border-top:1px solid var(--line);padding:48px 0 40px;color:var(--mut);fon
     m.textContent='Opening your email app with your request. If nothing opens, call or text (602) 640-7052.';
     window.location.href=href;
   });
-}
-</script>
-<script>
-{
-  const $=id=>document.getElementById(id);
-  const st=$('bState'),days=$('bDays'),times=$('bTimes'),form=$('bForm');
-  let slots=[],pick=null;
-  const fallback=()=>{days.innerHTML='';times.innerHTML='';$('bTz').hidden=true;st.innerHTML='Online booking is being set up. Call or text <a href="tel:+16026407052" style="color:var(--gold)">(602) 640-7052</a> and we’ll set a time, or <a href="#check" style="color:var(--gold)">request a free check</a>.';};
-  const esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-  const localTZ=Intl.DateTimeFormat().resolvedOptions().timeZone;
-  const localLabel=iso=>localTZ&&localTZ!=='America/Phoenix'?new Date(iso).toLocaleTimeString([], {hour:'numeric',minute:'2-digit'})+' your time':'';
-  function drawDays(sel){
-    const byDay=[...new Map(slots.filter(s=>s.open!==false).map(s=>[s.date,s])).values()];
-    days.innerHTML=byDay.map(s=>{const [dow,md]=s.dateLabel.split(', ');return `<button type="button" class="day" data-d="${esc(s.date)}" aria-pressed="${s.date===sel}"><span>${esc(dow)}</span><b>${esc(md)}</b></button>`}).join('');
-  }
-  function drawTimes(date){
-    times.innerHTML=slots.filter(s=>s.date===date).map(s=>s.open===false?`<button type="button" class="tm" disabled aria-label="${esc(s.label)} unavailable">${esc(s.label)}</button>`:`<button type="button" class="tm" data-s="${esc(s.start)}" aria-pressed="${pick&&pick.start===s.start}">${esc(s.label)}</button>`).join('');
-  }
-  function choose(date){pick=null;form.hidden=true;drawDays(date);drawTimes(date);}
-  async function load(){
-    try{
-      const r=await fetch('/api/slots',{cache:'no-store'});
-      if(!r.ok)return fallback();
-      const j=await r.json();slots=j.slots||[];
-      const firstOpen=slots.find(s=>s.open!==false);
-      if(!firstOpen){st.textContent='No open times in the next two weeks. Call or text (602) 640-7052.';return;}
-      st.hidden=true;choose(firstOpen.date);
-    }catch(e){fallback()}
-  }
-  days.addEventListener('click',e=>{const b=e.target.closest('.day');if(b)choose(b.dataset.d)});
-  times.addEventListener('click',e=>{const b=e.target.closest('.tm');if(!b||b.disabled)return;pick=slots.find(s=>s.start===b.dataset.s);drawTimes(pick.date);
-    const loc=localLabel(pick.start);$('bSel').innerHTML=`${esc(pick.dateLabel)} at <em>${esc(pick.label)}</em> Arizona time${loc?` <span style="font-family:'Inter Tight',sans-serif;font-size:15px;color:var(--mut)">(${esc(loc)})</span>`:''}`;form.hidden=false;$('bName').focus();});
-  form.addEventListener('submit',async e=>{
-    e.preventDefault();const v=id=>$(id).value.trim();
-    if(!pick)return;
-    if(!v('bName')||!v('bCo')||v('bPhone').replace(/\D/g,'').length<10||!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v('bEmail'))){$('bMsg').textContent='Please add your name, company, a 10-digit phone and a valid email.';return;}
-    $('bGo').disabled=true;$('bGo').textContent='Booking…';$('bMsg').textContent='';
-    try{
-      const r=await fetch('/api/book',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({start:pick.start,name:v('bName'),company:v('bCo'),phone:v('bPhone'),email:v('bEmail'),trade:v('bTrade'),size:v('bSize'),notes:v('bNotes'),website:v('bWeb')})});
-      const j=await r.json().catch(()=>({}));
-      if(r.ok&&j.ok){$('bk').innerHTML=`<div class="bdone"><p class="step">You’re booked</p><h3>${esc(j.label||pick.dateLabel+' at '+pick.label)}</h3><p>A calendar invite is on its way to ${esc(v('bEmail'))}. We’ll call you at ${esc(v('bPhone'))}.</p><p>Want a head start? <a href="/onboarding.html" style="color:var(--gold)">Fill out our onboarding page</a> before the call.</p></div>`;return;}
-      if(r.status===409){$('bMsg').textContent='That time was just taken. Please pick another.';await load();form.hidden=true;}
-      else if(r.status===400){$('bMsg').textContent='Please check your phone number and email.';}
-      else{$('bMsg').textContent='Booking didn’t go through. Call or text (602) 640-7052 and we’ll set it up.';}
-    }catch(err){$('bMsg').textContent='Booking didn’t go through. Call or text (602) 640-7052.';}
-    $('bGo').disabled=false;$('bGo').textContent='Confirm my call';
-  });
-  load();
 }
 </script>
 </body>
