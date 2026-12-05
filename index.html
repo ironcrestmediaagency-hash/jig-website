@@ -358,6 +358,9 @@ textarea{min-height:110px;resize:vertical}
 .tm{min-height:48px;border:1px solid var(--line);background:#0A0A09;color:var(--ink);cursor:pointer;font:500 15px "Inter Tight",sans-serif;white-space:nowrap}
 .tm:hover,.day:hover{border-color:var(--gold)}
 .tm[aria-pressed="true"]{background:var(--gold);color:#0B0A08;border-color:var(--gold)}
+[hidden]{display:none!important}
+.tm:disabled{cursor:not-allowed;color:#4A463F;background:#080807;border-color:#1C1A17;text-decoration:line-through;text-decoration-color:#3A362F}
+.tm:disabled:hover{border-color:#1C1A17}
 .tz{font-size:13px;color:var(--mut);margin-top:12px}
 .bform{display:grid;gap:14px;margin-top:26px;padding-top:22px;border-top:1px solid var(--line)}
 .bform .sel{font-family:"Libre Caslon Text",Georgia,serif;font-size:22px}
@@ -471,11 +474,11 @@ footer{border-top:1px solid var(--line);padding:48px 0 40px;color:var(--mut);fon
   const localTZ=Intl.DateTimeFormat().resolvedOptions().timeZone;
   const localLabel=iso=>localTZ&&localTZ!=='America/Phoenix'?new Date(iso).toLocaleTimeString([], {hour:'numeric',minute:'2-digit'})+' your time':'';
   function drawDays(sel){
-    const byDay=[...new Map(slots.map(s=>[s.date,s])).values()];
+    const byDay=[...new Map(slots.filter(s=>s.open!==false).map(s=>[s.date,s])).values()];
     days.innerHTML=byDay.map(s=>{const [dow,md]=s.dateLabel.split(', ');return `<button type="button" class="day" data-d="${esc(s.date)}" aria-pressed="${s.date===sel}"><span>${esc(dow)}</span><b>${esc(md)}</b></button>`}).join('');
   }
   function drawTimes(date){
-    times.innerHTML=slots.filter(s=>s.date===date).map(s=>`<button type="button" class="tm" data-s="${esc(s.start)}" aria-pressed="${pick&&pick.start===s.start}">${esc(s.label)}</button>`).join('');
+    times.innerHTML=slots.filter(s=>s.date===date).map(s=>s.open===false?`<button type="button" class="tm" disabled aria-label="${esc(s.label)} unavailable">${esc(s.label)}</button>`:`<button type="button" class="tm" data-s="${esc(s.start)}" aria-pressed="${pick&&pick.start===s.start}">${esc(s.label)}</button>`).join('');
   }
   function choose(date){pick=null;form.hidden=true;drawDays(date);drawTimes(date);}
   async function load(){
@@ -483,12 +486,13 @@ footer{border-top:1px solid var(--line);padding:48px 0 40px;color:var(--mut);fon
       const r=await fetch('/api/slots',{cache:'no-store'});
       if(!r.ok)return fallback();
       const j=await r.json();slots=j.slots||[];
-      if(!slots.length){st.textContent='No open times in the next two weeks. Call or text (602) 640-7052.';return;}
-      st.hidden=true;choose(slots[0].date);
+      const firstOpen=slots.find(s=>s.open!==false);
+      if(!firstOpen){st.textContent='No open times in the next two weeks. Call or text (602) 640-7052.';return;}
+      st.hidden=true;choose(firstOpen.date);
     }catch(e){fallback()}
   }
   days.addEventListener('click',e=>{const b=e.target.closest('.day');if(b)choose(b.dataset.d)});
-  times.addEventListener('click',e=>{const b=e.target.closest('.tm');if(!b)return;pick=slots.find(s=>s.start===b.dataset.s);drawTimes(pick.date);
+  times.addEventListener('click',e=>{const b=e.target.closest('.tm');if(!b||b.disabled)return;pick=slots.find(s=>s.start===b.dataset.s);drawTimes(pick.date);
     const loc=localLabel(pick.start);$('bSel').innerHTML=`${esc(pick.dateLabel)} at <em>${esc(pick.label)}</em> Arizona time${loc?` <span style="font-family:'Inter Tight',sans-serif;font-size:15px;color:var(--mut)">(${esc(loc)})</span>`:''}`;form.hidden=false;$('bName').focus();});
   form.addEventListener('submit',async e=>{
     e.preventDefault();const v=id=>$(id).value.trim();

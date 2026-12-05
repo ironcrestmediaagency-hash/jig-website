@@ -7,7 +7,7 @@ module.exports = async (req, res) => {
   if (!bk.configured()) return res.status(503).json({ error: 'not_configured' });
   try {
     const now = Date.now();
-    const slots = bk.generateSlots(now, await bk.busyTimes(now));
+    const slots = bk.generateSlots(now, await bk.busyTimes(now), bk.CFG, { withHeld: true });
     res.status(200).json({ tz: 'America/Phoenix', callMin: bk.CFG.callMin, meeting: bk.CFG.meeting, slots });
   } catch (e) {
     console.error('slots failed', e.message);
