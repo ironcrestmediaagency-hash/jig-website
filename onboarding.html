@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Client Onboarding | Jackson Investments Group</title>
+<link rel="icon" type="image/webp" href="logo.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE  a firm's client intake packet: clear, calm, complete
+   IDEA   the engagement letter + document checklist a client fills before the review starts
+   PICTURE the checklist itself, ticked as they go, beside a 3-step strip
+   COLOUR site palette: #070707 ground, #F1EBDF ink, #BE9A59 brass
+   TYPE   Libre Caslon Text headings + Inter Tight
+   LAYOUT one calm column for the form; checklist and steps above it */
+:root{color-scheme:dark;--bg:#070707;--bg2:#0E0E0D;--panel:#141412;--line:#2A2722;--ink:#F1EBDF;--mut:#A59E90;--gold:#BE9A59;--gold2:#D7B877}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Inter Tight",Inter,"Helvetica Neue",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Libre Caslon Text","Big Caslon",Georgia,serif;font-weight:400;line-height:1.1;margin:0;text-wrap:balance}
+p{margin:0}a{color:inherit}
+.wrap{max-width:920px;margin:0 auto;padding:0 max(4vw,16px)}
+.eyebrow{font-size:13px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);display:flex;align-items:center;gap:14px;margin:0 0 16px}
+.eyebrow::before{content:"";width:40px;height:1px;background:var(--gold)}
+.mut{color:var(--mut)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;font:600 14px/1 "Inter Tight",sans-serif;letter-spacing:.16em;text-transform:uppercase;text-decoration:none;border:1px solid var(--gold);color:var(--ink);background:transparent;cursor:pointer}
+.btn.solid{background:var(--gold);color:#0B0A08}.btn.solid:hover{background:var(--gold2)}.btn:hover{background:rgba(190,154,89,.12)}
+.btn:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--gold2);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<style>
+.nav{border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:16px;padding-bottom:16px}
+.brand{display:flex;align-items:center;gap:14px;text-decoration:none}
+.brand img{width:32px;height:auto}
+.w1{display:block;font-family:"Libre Caslon Text",Georgia,serif;font-size:21px;letter-spacing:.32em;line-height:1}
+.w2{display:block;font-size:10px;letter-spacing:.34em;color:var(--mut);margin-top:5px}
+.back{font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--mut);text-decoration:none}
+.head{padding:clamp(44px,6vw,80px) 0 28px}
+.head h1{font-size:clamp(36px,5vw,56px)}
+.head .lead{color:#CFC7B8;margin-top:16px;max-width:60ch;font-size:18px}
+.strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin-top:32px}
+.strip div{background:var(--bg2);padding:22px}
+.strip b{display:block;font-family:"Libre Caslon Text",Georgia,serif;font-weight:400;font-size:26px;color:var(--gold)}
+.strip span{color:var(--mut);font-size:15px}
+@media(max-width:640px){.strip{grid-template-columns:minmax(0,1fr)}}
+</style>
+<nav class="nav"><div class="wrap">
+  <a class="brand" href="/"><img src="logo.webp" alt="" onerror="this.remove()"><span><span class="w1">JACKSON</span><span class="w2">INVESTMENTS GROUP</span></span></a>
+  <a class="back" href="/">Back to site</a>
+</div></nav>
+
+<header class="head"><div class="wrap">
+  <p class="eyebrow">Client onboarding</p>
+  <h1>Everything we need to check your workers’ comp bill</h1>
+  <p class="lead">Fill this out once, about 10 minutes, then email us the documents below. The more accurate your answers, the more precise your estimate. Nothing here costs you anything.</p>
+  <div class="strip">
+    <div><b>1.</b><span>Answer the questions on this page and press submit.</span></div>
+    <div><b>2.</b><span>Attach your documents to the email that opens.</span></div>
+    <div><b>3.</b><span>Get your dollar estimate within 48 hours.</span></div>
+  </div>
+</div></header>
+
+<style>
+.sec{padding:28px 0}
+.sec h2{font-size:clamp(26px,3vw,34px);margin-bottom:10px}
+.docs{list-style:none;margin:20px 0 0;padding:0;border-top:1px solid var(--line)}
+.docs li{display:grid;grid-template-columns:28px minmax(0,1fr) auto;gap:14px;align-items:start;padding:16px 0;border-bottom:1px solid var(--line)}
+.docs input{width:22px;height:22px;accent-color:var(--gold);margin-top:3px}
+.docs b{display:block;font-weight:600}
+.docs span{color:var(--mut);font-size:15px}
+.tag{font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;padding:5px 8px;border:1px solid var(--gold);color:var(--gold);white-space:nowrap}
+.tag.need{background:var(--gold);color:#0B0A08}
+.privacy{margin-top:18px;padding:16px 18px;border-left:2px solid var(--gold);background:var(--bg2);color:#CFC7B8;font-size:15px}
+</style>
+<section class="sec"><div class="wrap">
+  <p class="eyebrow">Part 1</p>
+  <h2>Documents to send</h2>
+  <p class="mut">The first two get you a free estimate. The rest let us build your dispute. Tick them off as you gather them.</p>
+  <ul class="docs">
+    <li><input type="checkbox" id="d1" aria-label="Have last audits"><div><b>Last 2–3 year-end premium audits</b><span>The final audit statement and worksheet from your insurer for each policy year.</span></div><span class="tag need">Needed</span></li>
+    <li><input type="checkbox" id="d2" aria-label="Have payroll report"><div><b>Payroll report for the same years</b><span>Each employee’s job title, gross pay, overtime pay shown separately, and any reimbursements, per diem or bonuses.</span></div><span class="tag need">Needed</span></li>
+    <li><input type="checkbox" id="d3" aria-label="Have declarations page"><div><b>Policy declarations page</b><span>Shows your class codes, rates and policy dates. Your agent can send it.</span></div><span class="tag">Helpful</span></li>
+    <li><input type="checkbox" id="d4" aria-label="Have experience rating worksheet"><div><b>Experience rating worksheet (EMR)</b><span>Your official safety score for each year. Your agent can request it.</span></div><span class="tag">Helpful</span></li>
+    <li><input type="checkbox" id="d5" aria-label="Have subcontractor list"><div><b>Subcontractor list and insurance certificates</b><span>Who you paid, how much, and a certificate of insurance for each sub.</span></div><span class="tag">Helpful</span></li>
+    <li><input type="checkbox" id="d6" aria-label="Have job descriptions"><div><b>Job descriptions for office, sales and supervisor roles</b><span>A line or two on what each person does and whether they ever work on job sites.</span></div><span class="tag">Helpful</span></li>
+  </ul>
+  <p class="privacy">Before you send anything: black out Social Security numbers and never send bank account details. We don’t need them. We’ll send you our NDA to sign first if you ask for it below.</p>
+</div></section>
+
+<style>
+form{display:grid;gap:26px;margin-top:20px}
+fieldset{border:1px solid var(--line);background:var(--panel);padding:clamp(18px,3vw,28px);margin:0;display:grid;gap:16px}
+legend{font-family:"Libre Caslon Text",Georgia,serif;font-size:22px;padding:0 10px}
+.g2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+label{display:grid;gap:6px;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut)}
+label small{text-transform:none;letter-spacing:0;font-size:13px}
+input,select,textarea{font:16px "Inter Tight",sans-serif;color:var(--ink);background:#0A0A09;border:1px solid var(--line);padding:12px 14px;min-height:48px;width:100%;border-radius:0}
+textarea{min-height:96px;resize:vertical}
+.chk{display:grid;grid-template-columns:24px minmax(0,1fr);gap:12px;align-items:start;text-transform:none;letter-spacing:0;font-size:16px;color:#CFC7B8}
+.chk input{width:22px;height:22px;min-height:0;accent-color:var(--gold);margin-top:2px}
+.actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.msg{font-size:15px;color:var(--gold);min-height:1.5em}
+.req::after{content:" *";color:var(--gold)}
+@media(max-width:640px){.g2,.g3{grid-template-columns:minmax(0,1fr)}}
+footer{border-top:1px solid var(--line);margin-top:48px;padding:32px 0 40px;color:var(--mut);font-size:14px}
+</style>
+<section class="sec"><div class="wrap">
+  <p class="eyebrow">Part 2</p>
+  <h2>About your business</h2>
+  <p class="mut">Estimates are fine where you don’t know an exact number. Fields marked * are required.</p>
+  <form id="f" novalidate>
+    <fieldset><legend>Business &amp; contact</legend>
+      <div class="g2"><label class="req">Legal business name<input id="bizName" autocomplete="organization"></label><label>DBA (if different)<input id="dba"></label></div>
+      <div class="g3"><label class="req">Primary trade<select id="trade"><option value="">Choose…</option><option>Roofing</option><option>Framing / carpentry</option><option>Demolition</option><option>General contractor</option><option>Staffing agency</option><option>Trucking / hauling</option><option>Manufacturing</option><option>Other</option></select></label><label class="req">State(s) you work in<input id="states" placeholder="e.g. AZ, NV"></label><label>Years in business<input id="years" inputmode="numeric"></label></div>
+      <div class="g2"><label class="req">Your name<input id="cName" autocomplete="name"></label><label>Your title<input id="cTitle" placeholder="Owner, office manager…"></label></div>
+      <div class="g3"><label class="req">Phone<input id="cPhone" type="tel" autocomplete="tel"></label><label class="req">Email<input id="cEmail" type="email" autocomplete="email"></label><label>Best time to call<input id="cTime" placeholder="Mornings"></label></div>
+    </fieldset>
+
+    <fieldset><legend>Your workers’ comp policy</legend>
+      <div class="g2"><label>Insurance company<input id="carrier"></label><label>Insurance agent or agency<input id="agent"></label></div>
+      <div class="g3"><label>Policy start date<input id="pStart" type="date"></label><label>Policy end date<input id="pEnd" type="date"></label><label>Policy number <small>(optional)</small><input id="pNum"></label></div>
+      <div class="g3"><label>Yearly premium (approx.)<input id="premium" inputmode="numeric" placeholder="$"></label><label>Last audit result<select id="auditResult"><option value="">Choose…</option><option>Owed more</option><option>Got a refund</option><option>No change</option><option>Not sure</option></select></label><label>Safety score (EMR), if known<input id="emr" inputmode="decimal" placeholder="e.g. 0.95"></label></div>
+    </fieldset>
+
+    <fieldset><legend>Your people &amp; payroll</legend>
+      <div class="g3"><label class="req">Total employees<input id="empTotal" inputmode="numeric"></label><label>Field crew<input id="empField" inputmode="numeric"></label><label>Yearly payroll (approx.)<input id="payroll" inputmode="numeric" placeholder="$"></label></div>
+      <label>Office staff and what they do<textarea id="office" placeholder="e.g. Office manager (billing, scheduling, never on site); bookkeeper"></textarea></label>
+      <label>Estimators, salespeople and supervisors<textarea id="sales" placeholder="e.g. 2 estimators (visit sites to measure, no physical work); 1 project manager"></textarea></label>
+      <div class="g3"><label>Crews work overtime?<select id="ot"><option value="">Choose…</option><option>Yes, often</option><option>Sometimes</option><option>No</option></select></label><label>Owners / officers on payroll<input id="owners" placeholder="e.g. 2 owners"></label><label>Reimbursements or per diem?<select id="reimb"><option value="">Choose…</option><option>Yes</option><option>No</option><option>Not sure</option></select></label></div>
+    </fieldset>
+
+    <fieldset><legend>Subcontractors</legend>
+      <div class="g3"><label>Use subcontractors?<select id="subs"><option value="">Choose…</option><option>Yes</option><option>No</option></select></label><label>Yearly paid to subs (approx.)<input id="subSpend" inputmode="numeric" placeholder="$"></label><label>Collect insurance certificates?<select id="coi"><option value="">Choose…</option><option>From every sub</option><option>From some subs</option><option>Rarely or never</option></select></label></div>
+      <label>Anything that changed in the last 3 years<textarea id="changes" placeholder="New office hires, new type of work, new state, switched insurers…"></textarea></label>
+    </fieldset>
+
+    <fieldset><legend>Confirm</legend>
+      <label class="chk"><input type="checkbox" id="auth"><span>I’m authorized to share this business’s insurance and payroll records with Jackson Investments Group. *</span></label>
+      <label class="chk"><input type="checkbox" id="understand"><span>I understand the estimate is not a guarantee, and I’ll approve every dispute before it’s sent to my insurer. *</span></label>
+      <label class="chk"><input type="checkbox" id="nda"><span>Please send me your NDA to sign before I share documents.</span></label>
+    </fieldset>
+
+    <div class="actions"><button class="btn solid" type="submit">Submit &amp; open email</button><button class="btn" type="button" id="copy">Copy my answers</button></div>
+    <p class="msg" id="msg" aria-live="polite"></p>
+    <p class="mut" style="font-size:15px">Submitting opens your email app with your answers addressed to <a href="mailto:jacksoninvestmentsjig@gmail.com" style="color:var(--gold)">jacksoninvestmentsjig@gmail.com</a>. Attach your documents to that email and send. Questions? Call or text <a href="tel:+16026407052" style="color:var(--gold)">(602) 640-7052</a>.</p>
+  </form>
+</div></section>
+
+<footer><div class="wrap">© <span id="yr">2026</span> Jackson Investments Group. We review workers’ compensation premium audits and prepare corrections for business owners to approve. We do not sell insurance or provide legal advice.</div></footer>
+
+<script>
+{
+  const $=id=>document.getElementById(id);
+  $('yr').textContent=String(new Date().getFullYear());
+  const KEY='jig-onboarding';
+  const ids=['bizName','dba','trade','states','years','cName','cTitle','cPhone','cEmail','cTime','carrier','agent','pStart','pEnd','pNum','premium','auditResult','emr','empTotal','empField','payroll','office','sales','ot','owners','reimb','subs','subSpend','coi','changes'];
+  const boxes=['auth','understand','nda','d1','d2','d3','d4','d5','d6'];
+  try{const s=JSON.parse(localStorage.getItem(KEY)||'{}');ids.forEach(i=>{if(s[i]!=null)$(i).value=s[i]});boxes.forEach(i=>{if(s[i]!=null)$(i).checked=s[i]});}catch(e){}
+  const save=()=>{try{const s={};ids.forEach(i=>s[i]=$(i).value);boxes.forEach(i=>s[i]=$(i).checked);localStorage.setItem(KEY,JSON.stringify(s));}catch(e){}};
+  document.addEventListener('input',save);document.addEventListener('change',save);
+  const v=i=>$(i).value.trim();
+  function text(){
+    const docs=[['d1','Audits'],['d2','Payroll report'],['d3','Declarations page'],['d4','EMR worksheet'],['d5','Subcontractor list/COIs'],['d6','Job descriptions']].filter(d=>$(d[0]).checked).map(d=>d[1]).join(', ')||'none yet';
+    return ['BUSINESS','Name: '+v('bizName')+(v('dba')?' (DBA '+v('dba')+')':''),'Trade: '+v('trade'),'States: '+v('states'),'Years in business: '+v('years'),'',
+      'CONTACT','Name: '+v('cName')+(v('cTitle')?', '+v('cTitle'):''),'Phone: '+v('cPhone'),'Email: '+v('cEmail'),'Best time: '+v('cTime'),'',
+      'POLICY','Insurer: '+v('carrier'),'Agent: '+v('agent'),'Policy dates: '+v('pStart')+' to '+v('pEnd'),'Policy #: '+v('pNum'),'Yearly premium: '+v('premium'),'Last audit: '+v('auditResult'),'EMR: '+v('emr'),'',
+      'PEOPLE & PAYROLL','Total employees: '+v('empTotal'),'Field crew: '+v('empField'),'Yearly payroll: '+v('payroll'),'Office staff: '+v('office'),'Estimators/sales/supervisors: '+v('sales'),'Overtime: '+v('ot'),'Owners/officers: '+v('owners'),'Reimbursements/per diem: '+v('reimb'),'',
+      'SUBCONTRACTORS','Use subs: '+v('subs'),'Paid to subs: '+v('subSpend'),'Certificates: '+v('coi'),'Changes in last 3 years: '+v('changes'),'',
+      'Documents ready: '+docs,'Authorized to share records: '+($('auth').checked?'Yes':'No'),'Understands estimate/approval: '+($('understand').checked?'Yes':'No'),'Wants NDA first: '+($('nda').checked?'Yes':'No')].join('\n');
+  }
+  $('f').addEventListener('submit',e=>{
+    e.preventDefault();
+    const miss=[['bizName','business name'],['trade','trade'],['states','states'],['cName','your name'],['cPhone','phone'],['cEmail','email'],['empTotal','total employees']].filter(r=>!v(r[0])).map(r=>r[1]);
+    if(miss.length){$('msg').textContent='Please fill in: '+miss.join(', ')+'.';return;}
+    if(!$('auth').checked||!$('understand').checked){$('msg').textContent='Please tick the two required boxes under Confirm.';return;}
+    $('msg').textContent='Opening your email. Attach your documents, then send.';
+    location.href='mailto:jacksoninvestmentsjig@gmail.com?subject='+encodeURIComponent('Onboarding: '+v('bizName'))+'&body='+encodeURIComponent(text());
+  });
+  $('copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(text());$('msg').textContent='Copied. Paste it into an email to jacksoninvestmentsjig@gmail.com.';}catch(e){$('msg').textContent='Copy was blocked. Use Submit instead.';}});
+}
+</script>
+</body>
+</html>
