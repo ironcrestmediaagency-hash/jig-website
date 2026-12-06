@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Book a Call | Jackson Investments Group</title>
 <meta name="description" content="Book a free 20-minute call to see if your workers’ comp bill is worth checking.">
+<link rel="canonical" href="https://www.jacksoninvestments.agency/book">
 <link rel="icon" type="image/webp" href="logo.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -128,6 +129,7 @@ textarea{min-height:100px;resize:vertical}
 @media(max-width:520px){.row2{grid-template-columns:minmax(0,1fr)}.d{font-size:15px}.grid{gap:4px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "@id": "https://www.jacksoninvestments.agency/#org", "name": "Jackson Investments Group", "url": "https://www.jacksoninvestments.agency/", "logo": "https://www.jacksoninvestments.agency/logo.webp", "image": "https://www.jacksoninvestments.agency/logo.webp", "telephone": "+1-602-640-7052", "email": "jacksoninvestmentsjig@gmail.com", "description": "Workers' compensation premium audit review for contractors. We find overcharges on workers' comp audits and prepare corrections. $0 upfront; 20% of what's recovered.", "areaServed": [{"@type": "City", "name": "Phoenix"}, {"@type": "City", "name": "Chandler"}, {"@type": "City", "name": "Gilbert"}, {"@type": "City", "name": "Mesa"}, {"@type": "City", "name": "Scottsdale"}, {"@type": "City", "name": "Tempe"}, {"@type": "City", "name": "Queen Creek"}, {"@type": "City", "name": "San Tan Valley"}], "address": {"@type": "PostalAddress", "addressLocality": "Chandler", "addressRegion": "AZ", "addressCountry": "US"}, "priceRange": "$0 upfront, 20% of recovery", "potentialAction": {"@type": "ReserveAction", "target": "https://www.jacksoninvestments.agency/book", "name": "Book a free call"}}</script>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -209,6 +211,7 @@ textarea{min-height:100px;resize:vertical}
   </div>
 </main>
 
+<script src="/src.js"></script>
 <script>
 {
   const $=id=>document.getElementById(id);
@@ -296,7 +299,7 @@ textarea{min-height:100px;resize:vertical}
     if(!v('bName')||!v('bCo')||v('bPhone').replace(/\D/g,'').length<10||!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v('bEmail'))){$('bMsg').textContent='Please add your name, company, a 10-digit phone and a valid email.';return;}
     $('bGo').disabled=true;$('bGo').textContent='Scheduling…';$('bMsg').textContent='';
     try{
-      const r=await fetch('/api/book',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({start:pick.start,name:v('bName'),company:v('bCo'),phone:v('bPhone'),email:v('bEmail'),trade:v('bTrade'),size:v('bSize'),notes:v('bNotes'),website:v('bWeb')})});
+      const r=await fetch('/api/book',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({start:pick.start,name:v('bName'),company:v('bCo'),phone:v('bPhone'),email:v('bEmail'),trade:v('bTrade'),size:v('bSize'),notes:v('bNotes'),website:v('bWeb'),src:(window.jigSource?window.jigSource():'')})});
       const j=await r.json().catch(()=>({}));
       if(r.ok&&j.ok){
         card.className='card';card.innerHTML=`<section class="done" aria-live="polite"><div class="badge"><svg class="ico"><use href="#i-check"/></svg></div><h2>You’re scheduled</h2><p class="when"><svg class="ico"><use href="#i-cal"/></svg>${esc(pick.label)}, ${esc(longDate(pick.date))} · Arizona time</p><p>A calendar invite is on its way to ${esc(v('bEmail'))}. We’ll call you at ${esc(v('bPhone'))}.</p><div class="links"><a class="btn solid" href="/onboarding.html"><svg class="ico"><use href="#i-file"/></svg>Get a head start</a><a class="btn" href="/">Back to site</a></div></section>`;

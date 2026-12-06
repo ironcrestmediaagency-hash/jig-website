@@ -45,6 +45,7 @@ a{color:inherit}
 .btn:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--gold2);outline-offset:3px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "@id": "https://www.jacksoninvestments.agency/#org", "name": "Jackson Investments Group", "url": "https://www.jacksoninvestments.agency/", "logo": "https://www.jacksoninvestments.agency/logo.webp", "image": "https://www.jacksoninvestments.agency/logo.webp", "telephone": "+1-602-640-7052", "email": "jacksoninvestmentsjig@gmail.com", "description": "Workers' compensation premium audit review for contractors. We find overcharges on workers' comp audits and prepare corrections. $0 upfront; 20% of what's recovered.", "areaServed": [{"@type": "City", "name": "Phoenix"}, {"@type": "City", "name": "Chandler"}, {"@type": "City", "name": "Gilbert"}, {"@type": "City", "name": "Mesa"}, {"@type": "City", "name": "Scottsdale"}, {"@type": "City", "name": "Tempe"}, {"@type": "City", "name": "Queen Creek"}, {"@type": "City", "name": "San Tan Valley"}], "address": {"@type": "PostalAddress", "addressLocality": "Chandler", "addressRegion": "AZ", "addressCountry": "US"}, "priceRange": "$0 upfront, 20% of recovery", "potentialAction": {"@type": "ReserveAction", "target": "https://www.jacksoninvestments.agency/book", "name": "Book a free call"}}</script>
 </head>
 <body>
 
@@ -71,7 +72,7 @@ a{color:inherit}
       <img src="logo.webp" alt="" onerror="this.remove()">
       <span><span class="w1" style="display:block">JACKSON</span><span class="w2" style="display:block">INVESTMENTS GROUP</span></span>
     </a>
-    <div class="links"><a href="#how">How it works</a><a href="#find">What we find</a><a href="#pricing">Pricing</a><a href="#faq">Questions</a><a href="/book">Book a call</a></div>
+    <div class="links"><a href="#how">How it works</a><a href="#find">What we find</a><a href="#pricing">Pricing</a><a href="#faq">Questions</a><a href="/guides/">Guides</a></div>
     <a class="btn" href="/book">Book a call</a>
   </div>
 </nav>
@@ -365,7 +366,8 @@ textarea{min-height:110px;resize:vertical}
 
 <style>
 footer{border-top:1px solid var(--line);padding:48px 0 40px;color:var(--mut);font-size:15px}
-.fgrid{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(2,minmax(0,1fr));gap:32px}
+.fgrid{display:grid;grid-template-columns:minmax(0,1.3fr) repeat(3,minmax(0,1fr));gap:32px}
+@media(max-width:1000px){.fgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .fgrid h4{margin:0 0 12px;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);font-weight:600}
 .fgrid a{display:block;text-decoration:none;padding:3px 0}
 .legal{margin-top:36px;padding-top:20px;border-top:1px solid var(--line);font-size:13px;max-width:90ch}
@@ -376,7 +378,9 @@ footer{border-top:1px solid var(--line);padding:48px 0 40px;color:var(--mut);fon
     <div class="fgrid">
       <div><div class="brand" style="margin-bottom:12px"><img src="logo.webp" alt="" onerror="this.remove()"><span><span class="w1" style="display:block;color:var(--ink)">JACKSON</span><span class="w2" style="display:block">INVESTMENTS GROUP</span></span></div><p>Workers’ comp overcharge recovery for contractors and growing crews.</p></div>
       <div><h4>Contact</h4><a href="tel:+16026407052">(602) 640-7052</a><a href="mailto:jacksoninvestmentsjig@gmail.com">jacksoninvestmentsjig@gmail.com</a></div>
-      <div><h4>Get started</h4><a href="#check">Free overcharge check</a><a href="#how">How it works</a><a href="#pricing">Pricing</a></div>
+      <div><h4>Get started</h4><a href="/book">Book a free call</a><a href="#how">How it works</a><a href="#pricing">Pricing</a></div>
+      <div><h4>Who we help</h4><a href="/roofing-workers-comp">Roofing contractors</a><a href="/construction-workers-comp">Construction contractors</a><a href="/trucking-workers-comp">Trucking companies</a><a href="/staffing-workers-comp">Staffing agencies</a><a href="/service-areas">Service areas</a></div>
+      <div><h4>Guides</h4><a href="/guides/read-workers-comp-premium-audit">Reading your audit</a><a href="/guides/clerical-office-employees-class-code-8810">Office staff &amp; 8810</a><a href="/guides/overtime-workers-comp-payroll">Overtime</a><a href="/guides/dispute-workers-comp-audit-arizona">Disputing an audit</a><a href="/guides/">All guides</a></div>
     </div>
     <div style="margin-top:28px;display:flex;gap:12px;flex-wrap:wrap"><a class="btn" href="/onboarding.html" style="min-height:44px;font-size:12px">Client onboarding</a><a class="btn" href="/admin.html" style="min-height:44px;font-size:12px">Admin login</a></div>
     <p class="legal" style="margin-top:20px"><a href="/privacy.html">Privacy Policy</a> · <a href="/terms.html">Terms of Service</a></p>
@@ -399,5 +403,6 @@ footer{border-top:1px solid var(--line);padding:48px 0 40px;color:var(--mut);fon
   });
 }
 </script>
+<script src="/src.js"></script>
 </body>
 </html>

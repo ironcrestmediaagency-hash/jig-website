@@ -18,7 +18,7 @@ module.exports = async (req, res) => {
     const ev = await bk.createEvent(b);
     const when = `${slot.dateLabel} at ${slot.label} AZ`;
     const sms = `New call booked: ${when}. ${b.company} (${b.name}) ${b.phone}. ${bk.CFG.callMin} min.`;
-    const notified = await bk.notify(`New call booked: ${b.company}, ${when}`, sms + (b.notes ? `\nNotes: ${b.notes}` : '') + `\nEmail: ${b.email}`);
+    const notified = await bk.notify(`New call booked: ${b.company}, ${when}`, sms + (b.notes ? `\nNotes: ${b.notes}` : '') + `\nEmail: ${b.email}` + (b.src ? `\nFound us via: ${b.src}` : ''));
     console.log('booked', ev.id, 'notify', JSON.stringify(notified));
     res.status(200).json({ ok: true, label: when, meet: ev.hangoutLink || null });
   } catch (e) {
