@@ -118,6 +118,22 @@ section{padding:120px 0;border-top:1px solid var(--line)}
   </div>
 </section>
 
+
+<style>
+.band{position:relative;padding:0;border-top:1px solid var(--line);overflow:hidden}
+.band img{display:block;width:100%;height:min(62vh,620px);object-fit:cover;filter:grayscale(1) brightness(.62) contrast(1.08)}
+.band .ov{position:absolute;inset:0;display:flex;align-items:flex-end}
+.band .ov .wrap{width:100%;padding-bottom:64px}
+.band blockquote{font:300 clamp(34px,4.4vw,62px)/1.04 var(--serif);max-width:820px;letter-spacing:-.015em}
+.band blockquote em{color:var(--gold);font-style:italic}
+.credit{position:absolute;right:20px;bottom:14px;font:400 10px/1 var(--mono);letter-spacing:.06em;color:rgba(244,239,230,.45)}
+.credit a{color:inherit}
+</style>
+<section class="band" aria-label="Statement">
+  <img src="https://images.unsplash.com/photo-1631477076114-9123f721b9dc?auto=format&fit=crop&w=2000&q=80" alt="Black geometric blocks with soft shadows" loading="lazy" width="2000" height="1333">
+  <div class="ov"><div class="wrap"><blockquote class="rv">Search used to give ten blue links. <em>AI gives one answer.</em></blockquote></div></div>
+  <span class="credit">Photo: <a href="https://unsplash.com/@fakurian?utm_source=citalio&utm_medium=referral" rel="noopener">Milad Fakurian</a> / <a href="https://unsplash.com/?utm_source=citalio&utm_medium=referral" rel="noopener">Unsplash</a></span>
+</section>
 <style>
 .light{background:var(--ivory);color:var(--black);border-top:0}
 .light .eyebrow{color:var(--char)}
@@ -203,6 +219,7 @@ section{padding:120px 0;border-top:1px solid var(--line)}
 <style>
 .price .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,460px);gap:72px;align-items:start}
 .price .note{color:var(--soft);max-width:440px;margin-top:28px}
+.pfig{margin:40px 0 0;max-width:520px}.pfig img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;filter:grayscale(1) brightness(.7) contrast(1.05);border:1px solid var(--line)}.pfig figcaption{margin-top:10px;font:400 10px/1.4 var(--mono);letter-spacing:.06em;color:rgba(244,239,230,.45)}.pfig a{color:inherit}
 .plan{border:1px solid var(--gold);padding:44px 40px 40px;background:var(--panel)}
 .plan .amt{display:flex;align-items:baseline;gap:12px;margin:22px 0 6px}
 .plan .amt b{font:200 92px/1 var(--num);color:var(--gold);letter-spacing:-.05em;font-variant-numeric:lining-nums}
@@ -219,6 +236,7 @@ section{padding:120px 0;border-top:1px solid var(--line)}
       <div class="eyebrow">Pricing</div>
       <h2 class="rv">One plan. One price.</h2>
       <p class="note rv">No tiers to compare and no add-ons to unlock. Running marketing for several businesses? Use one subscription per business.</p>
+      <figure class="pfig rv"><img src="https://images.unsplash.com/photo-1472803828399-39d4ac53c6e5?auto=format&fit=crop&w=1200&h=900&q=80" alt="A dark stone staircase beside a building" loading="lazy" width="1200" height="900"><figcaption>Photo: <a href="https://unsplash.com/@bstefanik?utm_source=citalio&utm_medium=referral" rel="noopener">Boris Stefanik</a> / <a href="https://unsplash.com/?utm_source=citalio&utm_medium=referral" rel="noopener">Unsplash</a></figcaption></figure>
     </div>
     <div class="plan rv">
       <div class="eyebrow">Citalio</div>
@@ -259,7 +277,7 @@ section{padding:120px 0;border-top:1px solid var(--line)}
 </section>
 
 <style>
-.end{text-align:center;padding:136px 0}
+.end{text-align:center;padding:168px 0;position:relative;overflow:hidden}.end::before{content:"";position:absolute;inset:0;background:url("https://images.unsplash.com/photo-1526289034009-0240ddb68ce3?auto=format&fit=crop&w=2000&q=75") center/cover;filter:grayscale(1) brightness(.32)}.end .wrap{position:relative}.end .credit{z-index:1}
 .end h2{font-size:clamp(46px,6.4vw,96px);line-height:.98;max-width:900px;margin:0 auto 40px}
 .end h2 em{font-style:italic;color:var(--gold)}
 footer{border-top:1px solid var(--line);padding:36px 0 44px;font:400 12px/1.7 var(--mono);color:var(--soft);letter-spacing:.03em}
@@ -270,6 +288,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
     <h2 class="rv">Be the business AI can <em>actually describe.</em></h2>
     <a class="btn gold" href="https://buy.stripe.com/test_9B628kdPA36Z6bHevj0gw00" rel="noopener">Get Citalio · $35 / month</a>
   </div>
+  <span class="credit">Photo: <a href="https://unsplash.com/@scalzodesign?utm_source=citalio&utm_medium=referral" rel="noopener">Samuel Scalzo</a> / <a href="https://unsplash.com/?utm_source=citalio&utm_medium=referral" rel="noopener">Unsplash</a></span>
 </section>
 <footer>
   <div class="wrap">
