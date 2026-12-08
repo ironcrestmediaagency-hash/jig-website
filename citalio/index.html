@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Citalio — AI visibility for local business</title>
+<meta name="claude:search" content="Citalio landing page: a product that builds the service pages, answer pages and structured data AI assistants read so a local business can be recommended. Dark, minimal luxury design in obsidian black, champagne gold and warm ivory with a single $35 per month plan, a how-it-works section and an FAQ. AI visibility, answer engine optimization, AI search for local business.">
+<link rel="canonical" href="https://jacksoninvestments.agency/citalio/">
+<meta name="description" content="Citalio builds the pages, answers and structured data AI assistants read, so your business has something to be recommended for. $35 a month.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=JetBrains+Mono:wght@400;500&family=Manrope:wght@200;300;400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Citalio: obsidian dominant, ivory for reading, gold only on actions and key numbers. No gradients. */
+:root{--black:#080808;--gold:#C9A96E;--ivory:#F4EFE6;--char:#45413A;--soft:rgba(244,239,230,.64);--line:rgba(69,65,58,.7);--panel:#0E0E0D;
+--serif:"Cormorant Garamond",Georgia,serif;--num:"Manrope",system-ui,sans-serif;--sans:"Manrope",system-ui,sans-serif;--mono:"JetBrains Mono",ui-monospace,monospace}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{background:var(--black);color:var(--ivory);font:400 16px/1.65 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}.wrap{max-width:1200px;margin:0 auto;padding:0 32px}
+h1,h2,h3{font-family:var(--serif);font-weight:300;letter-spacing:-.015em;text-wrap:balance}
+.eyebrow{font:500 11px/1 var(--mono);letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
+.btn{display:inline-flex;align-items:center;gap:10px;font:600 14px/1 var(--sans);letter-spacing:.02em;padding:17px 26px;border:1px solid var(--gold);border-radius:2px;transition:background .25s,color .25s,border-color .25s}
+.btn.gold{background:var(--gold);color:var(--black)}.btn.gold:hover{background:var(--ivory);border-color:var(--ivory)}
+.btn.ghost{border-color:var(--line);color:var(--ivory)}.btn.ghost:hover{border-color:var(--gold);color:var(--gold)}
+section{padding:120px 0;border-top:1px solid var(--line)}
+.rv{opacity:0;transform:translateY(18px);transition:opacity .9s ease,transform .9s ease}.rv.in{opacity:1;transform:none}
+:focus-visible{outline:1px solid var(--gold);outline-offset:4px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+@media (max-width:820px){section{padding:84px 0}.wrap{padding:0 22px}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:20;background:var(--black);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:72px}
+.mark{display:flex;align-items:center;gap:12px;font:500 15px/1 var(--sans);letter-spacing:.32em;text-transform:uppercase}
+.mark i{width:9px;height:9px;background:var(--gold);transform:rotate(45deg);display:block}
+.nav nav{display:flex;gap:36px;font:500 13px/1 var(--sans);color:var(--soft)}
+.nav nav a:hover{color:var(--ivory)}
+.nav .btn{padding:12px 18px;font-size:13px}
+@media (max-width:820px){.nav nav{display:none}}
+</style>
+<header class="nav">
+  <div class="wrap">
+    <a class="mark" href="#top" aria-label="Citalio home"><i></i>Citalio</a>
+    <nav aria-label="Sections">
+      <a href="#how">How it works</a><a href="#build">What you get</a><a href="#pricing">Pricing</a><a href="#faq">Questions</a>
+    </nav>
+    <div style="display:flex;gap:22px;align-items:center"><a href="/citalio/app" style="font:500 13px/1 var(--sans);color:var(--soft)">Sign in</a><a class="btn ghost" href="https://buy.stripe.com/test_9B628kdPA36Z6bHevj0gw00" rel="noopener">Get Citalio</a></div>
+  </div>
+</header>
+
+<style>
+.hero{padding:104px 0 112px;border-top:0;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:48px;align-items:center}
+.hero h1{font-size:clamp(48px,5.8vw,86px);line-height:.98;margin:28px 0 30px}
+.hero h1 em{font-style:italic;font-weight:300;color:var(--gold)}
+.hero p.lede{font-size:18px;color:var(--soft);max-width:520px}
+.hero .cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:40px}
+.hero .fine{margin-top:26px;font:400 12px/1.6 var(--mono);color:var(--soft);letter-spacing:.02em}
+.stage{position:relative;min-height:560px;display:grid;place-items:center}
+.stage .lot{position:absolute;inset:0;pointer-events:none}
+.stage .lot>div{position:absolute;left:50%;top:50%;width:640px;aspect-ratio:1;transform:translate(-50%,-50%)}
+.answer{position:relative;justify-self:start;align-self:end;margin:0 0 -8px -24px;width:min(330px,100%);background:var(--panel);border:1px solid var(--line);padding:26px 26px 22px}
+.answer .q{font:400 12px/1.6 var(--mono);color:var(--soft);padding-bottom:18px;border-bottom:1px solid var(--line)}
+.answer .q b{display:block;color:var(--ivory);font:400 24px/1.2 var(--serif);margin-top:8px;letter-spacing:0}
+.answer ol{list-style:none;padding:0;margin:6px 0 0}
+.answer li{display:grid;grid-template-columns:26px 1fr auto;gap:10px;align-items:baseline;padding:15px 0;border-bottom:1px solid var(--line);font-size:14px}
+.answer li span.n{font:400 11px var(--mono);color:var(--soft)}
+.answer li small{display:block;color:var(--soft);font-size:12.5px;margin-top:3px}
+.answer li.you strong{color:var(--gold);font-weight:600}
+.tag{font:500 10px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--black);background:var(--gold);padding:5px 7px}
+.answer .cap{margin-top:14px;font:400 10.5px/1.5 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--soft)}
+@media (max-width:960px){.answer{justify-self:center;margin:0}.hero{padding:64px 0 80px}.hero .wrap{grid-template-columns:1fr}.stage{min-height:520px;overflow:hidden}.stage .lot>div{width:560px}}
+</style>
+<section class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">AI visibility for local business</div>
+      <h1>When customers ask AI who to hire, give it a reason to <em>say your name.</em></h1>
+      <p class="lede">Citalio builds the service pages, answers and structured data that AI assistants read, then re-checks every month. One flat price.</p>
+      <div class="cta">
+        <a class="btn gold" href="https://buy.stripe.com/test_9B628kdPA36Z6bHevj0gw00" rel="noopener">Get Citalio · $35 / month</a>
+        <a class="btn ghost" href="#how">How it works</a>
+      </div>
+      <p class="fine">Built to raise your odds. Not sold as a guarantee.</p>
+    </div>
+    <div class="stage" aria-hidden="true">
+      <div class="lot"><div id="lot-signal"></div></div>
+      <div class="answer">
+        <div class="q">Asked of an AI assistant<b>“Who’s the best roofer in Chandler, Arizona?”</b></div>
+        <ol>
+          <li class="you"><span class="n">01</span><div><strong>Your business</strong><small>Licensed, lists every service and area, answers pricing questions.</small></div><span class="tag">Cited</span></li>
+          <li><span class="n">02</span><div>A competitor<small>Strong reviews, detailed service pages.</small></div><span></span></li>
+          <li><span class="n">03</span><div>Another competitor<small>Long-established, clear service area.</small></div><span></span></li>
+        </ol>
+        <div class="cap">Illustration only. Not a real result.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.stats{padding:0}
+.stats .wrap{display:grid;grid-template-columns:repeat(3,1fr)}
+.stat{padding:56px 40px 52px 0;border-right:1px solid var(--line)}
+.stat+.stat{padding-left:40px}.stat:last-child{border-right:0}
+.stat b{display:block;font:200 clamp(52px,5.6vw,78px)/1 var(--num);color:var(--gold);letter-spacing:-.04em;font-variant-numeric:tabular-nums lining-nums}
+.stat p{margin-top:18px;max-width:300px;font-size:15px}
+.stat cite{display:block;margin-top:14px;font:400 10.5px/1.5 var(--mono);font-style:normal;letter-spacing:.08em;text-transform:uppercase;color:var(--soft)}
+@media (max-width:820px){.stats .wrap{grid-template-columns:1fr}.stat,.stat+.stat{padding:40px 0;border-right:0;border-bottom:1px solid var(--line)}.stat:last-child{border-bottom:0}}
+</style>
+<section class="stats" aria-label="Why this matters">
+  <div class="wrap">
+    <div class="stat rv"><b>45%</b><p>of consumers have used AI to find or get a recommendation for a local business.</p><cite>BrightLocal consumer survey, 2026</cite></div>
+    <div class="stat rv"><b>1.2%</b><p>of the business locations in one large study were recommended by ChatGPT.</p><cite>SOCi Local Visibility Index, 2026 · 350,000 locations</cite></div>
+    <div class="stat rv"><b>$35</b><p>a month, per business. One plan, everything included.</p><cite>Citalio pricing</cite></div>
+  </div>
+</section>
+
+<style>
+.light{background:var(--ivory);color:var(--black);border-top:0}
+.light .eyebrow{color:var(--char)}
+.light h2{font-size:clamp(40px,5vw,72px);line-height:1.02;max-width:820px;margin:24px 0 64px}
+.gaps{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--char)}
+.gap{padding:30px 32px 0 0}.gap+.gap{padding-left:32px;border-left:1px solid rgba(69,65,58,.35)}
+.gap span{font:500 11px var(--mono);letter-spacing:.14em;color:var(--char)}
+.gap h3{font-size:31px;line-height:1.1;margin:16px 0 12px}
+.gap p{color:var(--char);font-size:15px}
+@media (max-width:820px){.gaps{grid-template-columns:1fr}.gap,.gap+.gap{padding:26px 0;border-left:0;border-bottom:1px solid rgba(69,65,58,.35)}}
+</style>
+<section class="light">
+  <div class="wrap">
+    <div class="eyebrow">The problem</div>
+    <h2 class="rv">An assistant can only recommend what it can read.</h2>
+    <div class="gaps">
+      <div class="gap rv"><span>01</span><h3>A homepage and a phone number</h3><p>Most small business sites say almost nothing about what they do, where, or for whom. There is nothing to quote.</p></div>
+      <div class="gap rv"><span>02</span><h3>No answers on the page</h3><p>Customers ask AI real questions about price, timing and service area. If your site never answers them, someone else’s does.</p></div>
+      <div class="gap rv"><span>03</span><h3>Nothing labeled</h3><p>Without structured data, an assistant has to guess your services, hours and location. It usually picks a business it doesn’t have to guess about.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.how{border-top:0}
+.how .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:72px;align-items:center}
+.how h2,.build h2,.price h2,.faq h2{font-size:clamp(40px,5vw,72px);line-height:1.02;margin:24px 0 0}
+.how .lot{border:1px solid var(--line);background:var(--panel);padding:28px}
+.how .lot>div{width:100%;aspect-ratio:480/380}
+.steps{list-style:none;padding:0;margin-top:48px}
+.steps li{display:grid;grid-template-columns:64px 1fr;gap:8px;padding:28px 0;border-top:1px solid var(--line)}
+.steps li:last-child{border-bottom:1px solid var(--line)}
+.steps span{font:400 13px var(--mono);color:var(--gold);padding-top:7px}
+.steps h3{font-size:30px;line-height:1.15}
+.steps p{color:var(--soft);font-size:15px;margin-top:8px;max-width:460px}
+@media (max-width:960px){.how .wrap{grid-template-columns:1fr;gap:48px}}
+</style>
+<section class="how" id="how">
+  <div class="wrap">
+    <div class="lot rv" aria-hidden="true"><div id="lot-compose"></div></div>
+    <div>
+      <div class="eyebrow">How it works</div>
+      <h2 class="rv">Three steps. Then it keeps watch.</h2>
+      <ol class="steps">
+        <li class="rv"><span>01</span><div><h3>Describe your business</h3><p>Your services, the areas you cover, your hours, and the questions customers ask you most.</p></div></li>
+        <li class="rv"><span>02</span><div><h3>Citalio builds the pages</h3><p>A page for every service, an answers page, structured data, and a summary file written for AI systems.</p></div></li>
+        <li class="rv"><span>03</span><div><h3>Publish, then re-check monthly</h3><p>Add the pages to the site you already have. Each month Citalio checks how assistants describe you and flags what to update.</p></div></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<style>
+.build .head{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:end;margin-bottom:56px}
+.build .head p{color:var(--soft);max-width:440px;justify-self:end}
+.manifest{border:1px solid var(--line);background:var(--panel)}
+.manifest .bar{display:flex;justify-content:space-between;padding:14px 24px;border-bottom:1px solid var(--line);font:400 11px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--soft)}
+.row{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr) auto;gap:24px;align-items:baseline;padding:24px;border-bottom:1px solid var(--line)}
+.row:last-child{border-bottom:0}
+.row code{font:400 13px var(--mono);color:var(--gold);overflow-wrap:anywhere}
+.row h3{font:600 16px/1.4 var(--sans);letter-spacing:0}
+.row p{color:var(--soft);font-size:14.5px;margin-top:4px}
+.row em{font:400 11px var(--mono);font-style:normal;letter-spacing:.1em;text-transform:uppercase;color:var(--soft)}
+@media (max-width:820px){.build .head{grid-template-columns:1fr;gap:20px}.build .head p{justify-self:start}.row{grid-template-columns:1fr;gap:8px}}
+</style>
+<section class="build" id="build">
+  <div class="wrap">
+    <div class="head">
+      <div><div class="eyebrow">What you get</div><h2 class="rv">Everything an assistant looks for, built for you.</h2></div>
+      <p class="rv">Each file is written from your details and ready to add to your existing website. Nothing to design, nothing to code.</p>
+    </div>
+    <div class="manifest rv">
+      <div class="bar"><span>Your Citalio build</span><span>5 parts</span></div>
+      <div class="row"><code>/services/roof-repair</code><div><h3>Service pages</h3><p>One clear page per service: what it is, who it’s for, where you do it.</p></div><em>Per service</em></div>
+      <div class="row"><code>/answers</code><div><h3>Answers page</h3><p>The questions customers ask, answered plainly in your own terms.</p></div><em>Q&amp;A</em></div>
+      <div class="row"><code>schema.jsonld</code><div><h3>Structured data</h3><p>Machine-readable labels for your business, services, hours and service area.</p></div><em>Labels</em></div>
+      <div class="row"><code>llms.txt</code><div><h3>AI summary file</h3><p>A short, plain summary of your business written for AI systems to read first.</p></div><em>Summary</em></div>
+      <div class="row"><code>monthly-check</code><div><h3>Monthly re-check</h3><p>A report on how assistants describe you, with the specific changes worth making.</p></div><em>Every month</em></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.price .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,460px);gap:72px;align-items:start}
+.price .note{color:var(--soft);max-width:440px;margin-top:28px}
+.plan{border:1px solid var(--gold);padding:44px 40px 40px;background:var(--panel)}
+.plan .amt{display:flex;align-items:baseline;gap:12px;margin:22px 0 6px}
+.plan .amt b{font:200 92px/1 var(--num);color:var(--gold);letter-spacing:-.05em;font-variant-numeric:lining-nums}
+.plan .amt span{font:400 13px var(--mono);color:var(--soft);letter-spacing:.06em}
+.plan ul{list-style:none;padding:0;margin:30px 0 36px;border-top:1px solid var(--line)}
+.plan li{display:flex;gap:14px;padding:14px 0;border-bottom:1px solid var(--line);font-size:15px}
+.plan li::before{content:"";flex:none;width:7px;height:7px;margin-top:9px;background:var(--gold);transform:rotate(45deg)}
+.plan .btn{width:100%;justify-content:center}
+@media (max-width:960px){.price .wrap{grid-template-columns:1fr;gap:44px}.plan{padding:36px 26px 30px}.plan .amt b{font-size:76px}}
+</style>
+<section class="price" id="pricing">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">Pricing</div>
+      <h2 class="rv">One plan. One price.</h2>
+      <p class="note rv">No tiers to compare and no add-ons to unlock. Running marketing for several businesses? Use one subscription per business.</p>
+    </div>
+    <div class="plan rv">
+      <div class="eyebrow">Citalio</div>
+      <div class="amt"><b>$35</b><span>/ MONTH · PER BUSINESS</span></div>
+      <ul>
+        <li>Service pages for everything you offer</li>
+        <li>Answers page built from real customer questions</li>
+        <li>Structured data and AI summary file</li>
+        <li>Monthly re-check with specific fixes</li>
+        <li>Updates whenever your services change</li>
+      </ul>
+      <a class="btn gold" href="https://buy.stripe.com/test_9B628kdPA36Z6bHevj0gw00" rel="noopener" data-cta="checkout">Get Citalio</a>
+    </div>
+  </div>
+</section>
+
+<style>
+.faq .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:72px}
+.faq details{border-top:1px solid var(--line)}.faq details:last-child{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:24px;align-items:baseline;padding:26px 0;font:400 27px/1.2 var(--serif)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font:400 20px var(--mono);color:var(--gold);flex:none}
+.faq details[open] summary::after{content:"–"}
+.faq details p{color:var(--soft);padding:0 48px 28px 0;max-width:620px}
+@media (max-width:960px){.faq .wrap{grid-template-columns:1fr;gap:36px}.faq summary{font-size:21px}}
+</style>
+<section class="faq" id="faq">
+  <div class="wrap">
+    <div><div class="eyebrow">Questions</div><h2 class="rv">Straight answers.</h2></div>
+    <div>
+      <details open><summary>Can you guarantee an AI will recommend my business?</summary><p>No, and nobody honestly can. AI assistants decide on their own and their answers change from one day to the next. Citalio gives them clear, accurate material about your business, which is the part you control.</p></details>
+      <details><summary>Which assistants is this built for?</summary><p>The pages are built for how assistants such as ChatGPT, Gemini and Perplexity read the web. They are also ordinary, well-structured web pages, so they help in regular search too.</p></details>
+      <details><summary>Do I need a new website?</summary><p>No. Citalio produces pages and files you add to the site you already have, with step-by-step instructions.</p></details>
+      <details><summary>What else affects whether AI recommends me?</summary><p>Your reviews and your listings on places like Google and Yelp matter a great deal. Citalio handles your website’s side. Keeping reviews and listings strong is still yours to do.</p></details>
+      <details><summary>Can I use Citalio for my clients?</summary><p>Yes. If you run marketing for local businesses, use one subscription for each business you manage.</p></details>
+    </div>
+  </div>
+</section>
+
+<style>
+.end{text-align:center;padding:136px 0}
+.end h2{font-size:clamp(46px,6.4vw,96px);line-height:.98;max-width:900px;margin:0 auto 40px}
+.end h2 em{font-style:italic;color:var(--gold)}
+footer{border-top:1px solid var(--line);padding:36px 0 44px;font:400 12px/1.7 var(--mono);color:var(--soft);letter-spacing:.03em}
+footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+</style>
+<section class="end">
+  <div class="wrap">
+    <h2 class="rv">Be the business AI can <em>actually describe.</em></h2>
+    <a class="btn gold" href="https://buy.stripe.com/test_9B628kdPA36Z6bHevj0gw00" rel="noopener">Get Citalio · $35 / month</a>
+  </div>
+</section>
+<footer>
+  <div class="wrap">
+    <span>© 2026 Citalio · <a href="https://billing.stripe.com/p/login/test_9B628kdPA36Z6bHevj0gw00" rel="noopener" style="text-decoration:underline">Manage subscription</a></span>
+    <span>Citalio is not affiliated with OpenAI, Google or Perplexity.</span>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.12.2/lottie.min.js"></script>
+<script>
+(function(){
+  var still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function play(id, file, frame){
+    var el = document.getElementById(id);
+    if(!el || !window.lottie) return;
+    var a = lottie.loadAnimation({container: el, renderer: 'svg', loop: !still, autoplay: !still, path: file});
+    if(still) a.addEventListener('DOMLoaded', function(){ a.goToAndStop(frame, true); });
+  }
+  play('lot-signal', 'lottie/globe.json', 90);
+  play('lot-compose', 'lottie/compose.json', 300);
+
+  var items = document.querySelectorAll('.rv');
+  if(still || !('IntersectionObserver' in window)){ items.forEach(function(n){ n.classList.add('in'); }); return; }
+  var io = new IntersectionObserver(function(es){
+    es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, {rootMargin: '0px 0px -8% 0px'});
+  items.forEach(function(n){ io.observe(n); });
+})();
+</script>
+</body>
+</html>
